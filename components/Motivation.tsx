@@ -18,6 +18,7 @@ placeholder:
 note: "What drives me",
 footerNote:
   "I believe that not knowing something is not a limitation—it is the starting point for learning. Whether I am working with data, a new tool or an unfamiliar challenge, I am eager to learn, improve my skills and find practical solutions step by step.",
+  quote: "“",
         }
       : {
           label: "03 — Persönliche Perspektive",
@@ -29,6 +30,7 @@ placeholder:
 note: "Was mich antreibt",
 footerNote:
   "Ich glaube, dass etwas nicht zu wissen keine Grenze ist, sondern der Ausgangspunkt für Lernen. Ob ich mit Daten, einem neuen Tool oder einer unbekannten Herausforderung arbeite – ich bin motiviert zu lernen, meine Fähigkeiten weiterzuentwickeln und Schritt für Schritt praktische Lösungen zu finden.",
+  quote: "“",
         };
 
   return (
