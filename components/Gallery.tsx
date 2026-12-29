@@ -70,22 +70,22 @@ const galleryItems = [
   floatDuration: 5.8,
   },
   {
-    id: "04",
-    title: {
-      en: "Future Moment",
-      de: "Zukünftiger Moment",
-    },
-    image: "",
-    color: "bg-[#ffffff]",
-    mobileRotation: "rotate-3",
-    baseX: 145,
-    baseY: 165,
-    expandedX: 225,
-    expandedY: 245,
-    rotation: -10,
-    floatDistance: 7,
-    floatDuration: 6.5,
+  id: "04",
+  title: {
+    en: "Happy Moments",
+    de: "Schöne Momente",
   },
+  image: "/images/gallery/Happy.png",
+  color: "bg-[#827a70]",
+  mobileRotation: "rotate-3",
+  baseX: 145,
+  baseY: 165,
+  expandedX: 225,
+  expandedY: 245,
+  rotation: -10,
+  floatDistance: 7,
+  floatDuration: 6.5,
+},
 ];
 
 export default function Gallery() {
