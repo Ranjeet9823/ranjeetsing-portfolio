@@ -208,7 +208,7 @@ export default function Skills() {
             <div className="relative mt-10 aspect-[3/4] overflow-hidden border border-black/15 bg-[#ffffff] p-3 md:mt-16">
               <div className="relative h-full overflow-hidden border border-black/10">
                 <Image
-                  src="/images/gallery/Cricket-new.png"
+                  src="/images/gallery/Cricket.png"
                   alt="Cricket"
                   fill
                   sizes="(max-width: 768px) 45vw, 280px"
