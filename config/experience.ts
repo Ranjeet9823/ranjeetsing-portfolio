@@ -27,7 +27,7 @@ export const experiences: Experience[] = [
     id: "syde",
     number: "01",
     period: "11.2026 – Present",
-    company: "SYDE",
+    company: "SYDE Technology",
     location: {
       en: "Florence, Italy",
       de: "Florenz, Italien",
