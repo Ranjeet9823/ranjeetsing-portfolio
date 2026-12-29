@@ -18,7 +18,7 @@ export const siteConfig = {
   contact: {
     email: "ranjeetarb17@gmail.com",
     phone: "+49 155 10346282",
-    location: "Emden, Germany / Open to relocation",
+    location: "Munich, Germany / Open to relocation",
     linkedin: "https://www.linkedin.com/in/ranjeetsing-tawar-3203861b1/",
     github: "https://github.com/Ranjeet9823",
   },
