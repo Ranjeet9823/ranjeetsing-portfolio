@@ -1,26 +1,157 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ivory: #f8f7f4;
+  --charcoal: #1d1d1d;
+  --beige: #f3f1ec;
+  --forest: #1d1d1d;
+  --soft-grey: #858585;
+  --paper-line: rgba(29, 29, 29, 0.14);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background: #f8f7f4;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+  color: #1d1d1d;
+  background: #f8f7f4;
+  font-family: var(--font-sans), Arial, sans-serif;
+}
+
+/* Soft paper texture */
+body::before {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.014;
+  content: "";
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.7'/%3E%3C/svg%3E");
+}
+
+::selection {
+  color: #f8f7f4;
+  background: #1d1d1d;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial), Georgia, serif;
+}
+
+.font-sans {
+  font-family: var(--font-sans), Arial, sans-serif;
+}
+
+.eyebrow {
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.editorial-rule {
+  width: 100%;
+  height: 1px;
+  background: var(--paper-line);
+}
+
+/*
+  All main chapters use the same warm off-white background.
+  No green or black full-page background sections.
+*/
+#top,
+#projects,
+#motivation,
+#experience,
+#skills,
+#languages,
+#gallery,
+#contact {
+  color: #1d1d1d !important;
+  background: #f8f7f4 !important;
+}
+
+/* Slightly lighter panel background for cards and editorial pages */
+#projects article,
+#experience article,
+#languages article,
+#skills article,
+#motivation > div > div > div {
+  background-color: #fbfaf7 !important;
+}
+
+/* Keep all section text readable after removing dark backgrounds */
+#projects h1,
+#projects h2,
+#projects h3,
+#projects p,
+#projects span,
+#projects a,
+#projects button,
+#experience h1,
+#experience h2,
+#experience h3,
+#experience p,
+#experience span,
+#experience a,
+#experience button,
+#languages h1,
+#languages h2,
+#languages h3,
+#languages p,
+#languages span,
+#languages a,
+#languages button,
+#gallery h1,
+#gallery h2,
+#gallery h3,
+#gallery p,
+#gallery span,
+#gallery a,
+#gallery button {
+  color: inherit;
+}
+
+/* Gentle borders throughout the website */
+[class*="border"] {
+  border-color: rgba(29, 29, 29, 0.16);
+}
+
+/* Do not change real project screenshots and personal images */
+img {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }
